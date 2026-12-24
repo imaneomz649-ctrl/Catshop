@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Miaou Shop - Boutique pour chats">
+  <title>Miaou Shop | Boutique pour chats</title>
+  <link rel="stylesheet" href="test.css">
+</head>
+<body>
+
+<div class="top-bar">
+  Bienvenue chez Miaou Shop — Tout le bonheur de votre chat ♡
+</div>
+
+<header class="header">
+  <a href="#accueil" class="logo">
+    <img src="image/cadeau.jpeg" alt="Miaou Shop">
+    <span>Miaou <b>Shop</b></span>
+  </a>
+
+  <button class="mobile-btn" id="mobileMenuBtn">☰</button>
+
+  <form class="search" id="searchForm">
+    <input type="search" id="searchInput"
+      placeholder="Rechercher un produit...">
+    <button type="submit">⌕</button>
+  </form>
+
+  <div class="header-buttons">
+    <button class="account-btn" id="accountBtn">♙ Connexion</button>
+    <button class="cart-btn" id="cartOpenBtn">
+      🛒 Panier <span id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+
+<nav class="navbar" id="mainMenu">
+  <a href="#accueil">Accueil</a>
+  <a href="#catalogue">Catégories</a>
+  <a href="#produits">Produits</a>
+  <a href="#articles">Conseils</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="accueil">
+    <div class="hero-content">
+      <span class="tag">♡ LE BONHEUR DE VOTRE CHAT</span>
+      <h1>Le meilleur pour<br>votre <em>petit compagnon.</em></h1>
+      <p>
+        Découvrez notre sélection de produits pour prendre
+        soin de votre chat et lui offrir le confort qu'il mérite.
+      </p>
+      <a href="#produits" class="main-btn">Découvrir la boutique →</a>
+
+      <div class="hero-note">
+        ♡ Qualité &nbsp; ♡ Confort &nbsp; ♡ Bien-être
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="image/catot.jpg" alt="Chat">
+      <div class="image-label">Made with love ♡</div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="section" id="catalogue">
+    <div class="section-title">
+      <span class="tag">EXPLOREZ NOTRE BOUTIQUE</span>
+      <h2>Nos catégories</h2>
+      <p>Tout ce dont votre chat a besoin au quotidien.</p>
+    </div>
+
+    <div class="categories">
+      <a href="#produits" class="category-card" data-category-link="Toilettage">
+        <img src="image/pro.jpg" alt="Toilettage">
+        <div><h3>Toilettage</h3><span>Découvrir →</span></div>
+      </a>
+
+      <a href="#produits" class="category-card" data-category-link="Soins">
+        <img src="image/CLEAN.jpeg" alt="Soins">
+        <div><h3>Soins & hygiène</h3><span>Découvrir →</span></div>
+      </a>
+
+      <a href="#produits" class="category-card" data-category-link="Accessoires">
+        <img src="image/pro3.jpeg" alt="Accessoires">
+        <div><h3>Accessoires</h3><span>Découvrir →</span></div>
+      </a>
+
+      <a href="#produits" class="category-card" data-category-link="Nourriture">
+        <img src="image/OIP (1).jpeg" alt="Alimentation">
+        <div><h3>Alimentation</h3><span>Découvrir →</span></div>
+      </a>
+
+      <a href="#produits" class="category-card" data-category-link="Repos">
+        <img src="image/coach3.jpeg" alt="Repos">
+        <div><h3>Repos & confort</h3><span>Découvrir →</span></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- PRODUITS -->
+  <section class="products-section" id="produits">
+    <div class="section-title">
+      <span class="tag">NOTRE SÉLECTION</span>
+      <h2>Nos produits</h2>
+      <p>Des essentiels sélectionnés avec amour pour votre chat.</p>
+    </div>
+
+    <div class="filter-row" id="filterRow">
+      <button class="filter-btn active" data-filter="Tous">Tout voir</button>
+      <button class="filter-btn" data-filter="Soins">Soins</button>
+      <button class="filter-btn" data-filter="Toilettage">Toilettage</button>
+      <button class="filter-btn" data-filter="Nourriture">Nourriture</button>
+      <button class="filter-btn" data-filter="Accessoires">Accessoires</button>
+      <button class="filter-btn" data-filter="Repos">Repos</button>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+
+    <p class="empty-state" id="emptyState" hidden>
+      Aucun produit trouvé. Essayez une autre recherche.
+    </p>
+  </section>
+
+  <!-- CONSEILS -->
+  <section class="section articles-section" id="articles">
+    <div class="section-title">
+      <span class="tag">LE MAGAZINE MIAOU</span>
+      <h2>Conseils & astuces</h2>
+      <p>Quelques conseils pour rendre votre chat heureux.</p>
+    </div>
+
+    <div class="articles-grid">
+      <article class="article-card">
+        <img src="image/catot.jpg" alt="Chat">
+        <div>
+          <span>BIEN-ÊTRE</span>
+          <h3>Comment prendre soin de son chat ?</h3>
+          <p>Découvrez les gestes essentiels pour son bien-être quotidien.</p>
+        </div>
+      </article>
+
+      <article class="article-card">
+        <img src="image/pro.jpg" alt="Toilettage">
+        <div>
+          <span>TOILETTAGE</span>
+          <h3>Prendre soin de son pelage</h3>
+          <p>Un brossage régulier pour garder un pelage propre et doux.</p>
+        </div>
+      </article>
+
+      <article class="article-card">
+        <img src="image/OIP (1).jpeg" alt="Nourriture">
+        <div>
+          <span>ALIMENTATION</span>
+          <h3>Bien choisir sa nourriture</h3>
+          <p>Une alimentation adaptée aux besoins de votre compagnon.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- AVANTAGES -->
+  <section class="benefits">
+    <div><span>🚚</span><h3>Livraison offerte</h3><p>À partir de 69€</p></div>
+    <div><span>🔒</span><h3>Paiement sécurisé</h3><p>Vos achats en sécurité</p></div>
+    <div><span>🎁</span><h3>Idées cadeaux</h3><p>Pour votre petit compagnon</p></div>
+    <div><span>♡</span><h3>Service attentionné</h3><p>Préparation avec soin</p></div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <div class="footer-main">
+    <div class="footer-brand">
+      <img src="image/cadeau.jpeg" alt="Miaou Shop">
+      <h2>Miaou Shop ♡</h2>
+      <p>Tout ce dont votre chat a besoin : soins, accessoires,
+      toilettage, confort et alimentation.</p>
+    </div>
+
+    <div>
+      <h3>INFORMATIONS</h3>
+      <a href="#contact">Mentions légales</a>
+      <a href="#contact">Conditions générales</a>
+      <a href="mailto:imaneomz649@gmail.com">Contactez-nous</a>
+    </div>
+
+    <div>
+      <h3>CATÉGORIES</h3>
+      <a href="#produits">Soins & hygiène</a>
+      <a href="#produits">Toilettage</a>
+      <a href="#produits">Accessoires</a>
+      <a href="#produits">Repos & confort</a>
+    </div>
+
+    <div>
+      <h3>CONTACT</h3>
+      <p>☎ 06 75 34 34 28</p>
+      <p>✉ imaneomz649@gmail.com</p>
+      <p>📍 Rabat, Maroc</p>
+    </div>
+  </div>
+
+  <div class="newsletter">
+    <div>
+      <h3>La newsletter Miaou ♡</h3>
+      <p>Recevez nos nouveautés et conseils.</p>
+    </div>
+    <form id="newsletterForm">
+      <input type="email" id="newsletterEmail"
+        placeholder="Votre adresse e-mail" required>
+      <button type="submit">S'abonner →</button>
+    </form>
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Miaou Shop — Made with love for cats ♡
+  </div>
+</footer>
+
+<!-- MODAL DETAILS -->
+<div class="modal-backdrop" id="detailModal">
+  <div class="detail-modal">
+    <button class="modal-close" data-close="detailModal">×</button>
+    <img id="detailImage" src="" alt="Produit">
+    <div class="detail-info">
+      <span class="tag" id="detailCategory"></span>
+      <h2 id="detailName"></h2>
+      <p class="detail-price" id="detailPrice"></p>
+      <p id="detailDescription"></p>
+      <button class="main-btn" id="detailAddBtn">Ajouter au panier 🛒</button>
+    </div>
+  </div>
+</div>
+
+<!-- PANIER -->
+<div class="drawer-backdrop" id="cartBackdrop"></div>
+
+<aside class="cart-drawer" id="cartDrawer">
+  <div class="drawer-head">
+    <h2>Votre panier ♡</h2>
+    <button id="cartCloseBtn">×</button>
+  </div>
+
+  <div id="cartItems" class="cart-items">
+    <p class="cart-empty">Votre panier est vide.</p>
+  </div>
+
+  <div class="cart-total">
+    <span>Total</span>
+    <strong id="cartTotal">0,00 DH</strong>
+  </div>
+
+  <button class="checkout-btn" id="checkoutBtn">Continuer</button>
+  <small>Paiement de démonstration : aucun paiement réel.</small>
+</aside>
+
+<div class="toast" id="toast"></div>
+
+<script src="project.js"></script>
+</body>
+</html>
